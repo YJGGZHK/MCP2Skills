@@ -1,3 +1,5 @@
+
+
 # MCP2Skills
 
 🚀 Convert any MCP server into a Claude Skill with 90% context savings.
@@ -212,6 +214,7 @@ Check your config file:
 - Environment variables are properly set
 - Server binary/package is accessible
 - Test MCP server directly first
+- If the converter prints `Failed to connect to MCP server`, it falls back to an empty tool list; fix the config and rerun
 
 ### Testing the Generated Skill
 
